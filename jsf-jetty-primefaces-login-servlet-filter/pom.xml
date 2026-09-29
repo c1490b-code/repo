@@ -16,14 +16,14 @@
         <java.version>1.6</java.version>
 
         <slf4j.version>1.7.7</slf4j.version>
-        <logback.version>1.1.2</logback.version>
-        <junit.version>4.11</junit.version>
+        <logback.version>1.2.13</logback.version>
+        <junit.version>4.13.1</junit.version>
         <mockito.version>1.10.8</mockito.version>
         <powermock.version>1.5.6</powermock.version>
         <el.version>2.2.1-b04</el.version>
         <servlet.version>3.0.1</servlet.version>
         <jsf.version>2.2.8-02</jsf.version>
-        <primefaces.version>5.1</primefaces.version>
+        <primefaces.version>8.0</primefaces.version>
 
         <maven-compiler-plugin.version>3.1</maven-compiler-plugin.version>
         <jetty-maven-plugin.version>8.1.14.v20131031</jetty-maven-plugin.version>
